@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Starling for macOS</title>
+  <meta name="description" content="Starling support: controls, modes, ships, refits, bosses, saving, audio, fullscreen, and how to get help.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="index.html"><img src="icon.png" alt="Starling app icon">Starling</a>
+      <nav>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <main class="doc">
+      <h1>Support</h1>
+      <p class="meta">Starling for macOS · Version 1.0</p>
+
+      <div class="callout">Need help or found a bug? Please use the contact options on this page or open an issue on the Starling issue tracker. Do not include personal information in public issues.</div>
+
+      <h2>Controls</h2>
+      <table>
+        <tr><th>Action</th><th>Keys</th></tr>
+        <tr><td>Move</td><td>W A S D</td></tr>
+        <tr><td>Aim</td><td>Automatic — locks onto the nearest hostile</td></tr>
+        <tr><td>Fire</td><td>Space (hold; watch the heat meter)</td></tr>
+        <tr><td>Dash / backstep</td><td>Shift</td></tr>
+        <tr><td>Pick a refit</td><td>A / D to select, Space to confirm</td></tr>
+        <tr><td>Change mode (title)</td><td>A / D</td></tr>
+        <tr><td>Hangar (title)</td><td>H</td></tr>
+        <tr><td>Settings (title or pause)</td><td>S</td></tr>
+        <tr><td>Toggle sound</td><td>M</td></tr>
+        <tr><td>Toggle fullscreen</td><td>F (or ⌃⌘F)</td></tr>
+        <tr><td>Pause / resume</td><td>Esc or P</td></tr>
+      </table>
+
+      <h2>Frequently asked questions</h2>
+
+      <details open>
+        <summary>How do I aim?</summary>
+        <p>You don’t — the ship automatically aims at the nearest enemy or boss, marked by a cyan reticle. Between waves the nose follows your movement keys. Holding Space keeps firing toward the current target, so you can focus on moving and dashing.</p>
+      </details>
+
+      <details>
+        <summary>Why did my gun stop firing?</summary>
+        <p>Weapon heat. Every shot adds 5.5% heat; at 100% the gun vents for 1.15 seconds (the HUD shows VENTING) and then resumes automatically. Release Space for a moment to cool down, or pick up Thermal Sink refits.</p>
+      </details>
+
+      <details>
+        <summary>How does dashing work?</summary>
+        <p>Shift dashes in the direction you are steering and grants a brief 0.18s invulnerability window — enough to phase through a bullet or a sweep beam. If you are standing still, Shift performs a short backstep away from the nearest threat. Dash cooldown is 1.30s before refits.</p>
+      </details>
+
+      <details>
+        <summary>How do I earn Cores and unlock ships?</summary>
+        <p>Every finished run awards Cores: score / 100 + kills × 2 + wave reached × 5. Open the Hangar with H on the title screen, select the Needle (200 Cores) or Bulwark (350 Cores), and press Space to buy and equip. The Starling is free.</p>
+      </details>
+
+      <details>
+        <summary>What is saved on my Mac?</summary>
+        <p>High scores and best waves per mode, total Cores, unlocked and selected ships, volume settings, the mute flag, and the screen-shake toggle. Everything is stored locally in the app’s sandbox container. Deleting the app removes it.</p>
+      </details>
+
+      <details>
+        <summary>Can I change the volume or turn off screen shake?</summary>
+        <p>Yes. Press S on the title screen or while paused to open Settings. Use W/S to choose Music Volume, Sound Volume, or Screen Shake; A/D adjusts; Space toggles Screen Shake. All changes save immediately. M toggles all sound from any screen.</p>
+      </details>
+
+      <details>
+        <summary>How do I play in fullscreen or resize the window?</summary>
+        <p>Press F, use ⌃⌘F, or click the green window button. The window can also be resized down to 960×540, and the 1280×720 game scene scales to fit while keeping its aspect ratio.</p>
+      </details>
+
+      <details>
+        <summary>I’m stuck on a boss. Any tips?</summary>
+        <p>Bosses appear every fifth wave and alternate between the Overseer and the Weaver. During the shielded phase transition the boss cannot be damaged, so use that second to reposition, clear adds, or cool your gun. Save your dash for overlapping patterns, and remember that adds pull auto-aim off the boss — clearing them first often makes the next phase easier.</p>
+      </details>
+
+      <details>
+        <summary>Does Starling collect any data or require an internet connection?</summary>
+        <p>No. Starling has no accounts, ads, analytics, tracking, or network access. It plays entirely offline. See the <a href="privacy.html">Privacy Policy</a>.</p>
+      </details>
+
+      <h2>Contact</h2>
+      <p>Support requests and bug reports: open an issue at <a href="https://github.com/xgm541/starling/issues">github.com/xgm541/starling/issues</a> or use the support link on the Starling App Store listing. Please include your macOS version and a short description of what happened.</p>
+    </main>
+
+    <footer class="site">
+      <span>© 2026 Marcin Bielen. Starling for macOS.</span>
+      <span><a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>
